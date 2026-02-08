@@ -1,0 +1,7 @@
+{
+  "name": "MarketMorph AI",
+  "description": "Visualize your product on various marketing mediums using Gemini 2.5 Flash Image. Upload a product photo and see it on mugs, billboards, t-shirts, and more with consistent branding.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
